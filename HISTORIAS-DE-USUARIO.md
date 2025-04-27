@@ -11,32 +11,31 @@
 | [H007]()  | Cierre de sesión clientes |
 | [H008]()  | Visualización del menú |
 | [H009]() | Clasificación del menú |
-| [H010]() | Selección tamaño y cocción |
-| [H011]() | Modificación del carrito de compras |
-| [H012]() | Agregar un producto y hacer un pedido |
-| [H013]() | Resumen del pedido |
-| [H014]() | Métodos de pago |
-| [H015]() | Confirmación del pedido |
-| [H016]() | Notificación de pedido listo para recoger o enviar |
-| [H017]() | Notificación de cambios en el estado del pedido |
-| [H018]() | Historial de pedidos |
-| [H019]() | Seguimiento del estado del pedido |
-| [H020]() | Detalles del pedido |
-| [H021]() | Lista de productos |
-| [H022]() | Actualización de Producto |
-| [H023]() | Añadir Producto |
-| [H024]() | Actualización de inventario |
-| [H025]() | Visualización de pedidos en tiempo real |
-| [H026]() | Filtrado de pedidos por estado |
-| [H027]() | Cambio de estado de pedidos |
-| [H028]() | Notificación de actualizaciones a clientes |
-| [H029]() | Crear promociones |
-| [H030]() | Acceso a la gestión de promociones |
-| [H031]() | Activación de promociones |
-| [H032]() | Modificación de promociones |
-| [H033]() | Desactivación de promociones |
-| [H034]() | Eliminación de promociones |
-| [H035]() | Notificaciones de nuevos pedidos |
+| [H010]() | Modificación del carrito de compras |
+| [H011]() | Agregar un producto y hacer un pedido |
+| [H012]() | Resumen del pedido |
+| [H013]() | Métodos de pago |
+| [H014]() | Confirmación del pedido |
+| [H015]() | Notificación de pedido listo para recoger o enviar |
+| [H016]() | Notificación de cambios en el estado del pedido |
+| [H017]() | Historial de pedidos |
+| [H018]() | Seguimiento del estado del pedido |
+| [H019]() | Detalles del pedido |
+| [H020]() | Lista de productos |
+| [H021]() | Actualización de Producto |
+| [H022]() | Añadir Producto |
+| [H023]() | Actualización de inventario |
+| [H024]() | Visualización de pedidos en tiempo real |
+| [H025]() | Filtrado de pedidos por estado |
+| [H026]() | Cambio de estado de pedidos |
+| [H027]() | Notificación de actualizaciones a clientes |
+| [H028]() | Crear promociones |
+| [H029]() | Acceso a la gestión de promociones |
+| [H030]() | Activación de promociones |
+| [H031]() | Modificación de promociones |
+| [H032]() | Desactivación de promociones |
+| [H033]() | Eliminación de promociones |
+| [H034]() | Notificaciones de nuevos pedidos |
 
 
 
