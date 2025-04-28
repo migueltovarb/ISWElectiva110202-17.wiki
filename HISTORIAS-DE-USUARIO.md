@@ -24,7 +24,7 @@
 | [H020]() | Lista de productos |
 | [H021]() | Actualización de Producto |
 | [H022]() | Añadir Producto |
-| [H023]() | Actualización de inventario |
+| [H023]() | Actualización de Estado |
 | [H024]() | Visualización de pedidos en tiempo real |
 | [H025]() | Filtrado de pedidos por estado |
 | [H026]() | Cambio de estado de pedidos |
