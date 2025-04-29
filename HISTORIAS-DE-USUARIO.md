@@ -2,8 +2,8 @@
 
 | ID | Nombre |
 |----|--------|
-| [H001](https://github.com/migueltovarb/ISWElectiva110202-17/issues/1)  | Creación de cuentas para el restaurante |
-| [H002](https://github.com/migueltovarb/ISWElectiva110202-17/issues/2)  | Inicio y cierre de sesión del personal del restaurante |
+| [H001](https://github.com/migueltovarb/ISWElectiva110202-17/issues/1)  | Crear un nuevo empleado desde el panel administrativo |
+| [H002](https://github.com/migueltovarb/ISWElectiva110202-17/issues/2)  | Inicio de sesión del personal del restaurante |
 | [H003](https://github.com/migueltovarb/ISWElectiva110202-17/issues/3)  | Cierre de sesión para el personal del restaurante |
 | [H004](https://github.com/migueltovarb/ISWElectiva110202-17/issues/4)  | Registro de Clientes |
 | [H005](https://github.com/migueltovarb/ISWElectiva110202-17/issues/5)  | Recuperación de la Contraseña Cliente |
@@ -21,10 +21,10 @@
 | [H017](https://github.com/migueltovarb/ISWElectiva110202-17/issues/17) | Historial de pedidos |
 | [H018](https://github.com/migueltovarb/ISWElectiva110202-17/issues/18) | Seguimiento del estado del pedido |
 | [H019](https://github.com/migueltovarb/ISWElectiva110202-17/issues/19) | Detalles del pedido |
-| [H020](https://github.com/migueltovarb/ISWElectiva110202-17/issues/20) | Lista de productos |
+| [H020](https://github.com/migueltovarb/ISWElectiva110202-17/issues/20) | Lista de productos - ADMIN |
 | [H021](https://github.com/migueltovarb/ISWElectiva110202-17/issues/21) | Actualización de Producto |
 | [H022](https://github.com/migueltovarb/ISWElectiva110202-17/issues/22) | Añadir Producto |
-| [H023](https://github.com/migueltovarb/ISWElectiva110202-17/issues/23) | Actualización de Estado |
+| [H023](https://github.com/migueltovarb/ISWElectiva110202-17/issues/23) | Actualización de Estado de Producto |
 | [H024](https://github.com/migueltovarb/ISWElectiva110202-17/issues/24) | Visualización de pedidos en tiempo real |
 | [H025](https://github.com/migueltovarb/ISWElectiva110202-17/issues/25) | Filtrado de pedidos por estado |
 | [H026](https://github.com/migueltovarb/ISWElectiva110202-17/issues/26) | Cambio de estado de pedidos |
@@ -36,6 +36,10 @@
 | [H032](https://github.com/migueltovarb/ISWElectiva110202-17/issues/32) | Desactivación de promociones |
 | [H033](https://github.com/migueltovarb/ISWElectiva110202-17/issues/33) | Eliminación de promociones |
 | [H034](https://github.com/migueltovarb/ISWElectiva110202-17/issues/34) | Notificaciones de nuevos pedidos |
+| [H035](https://github.com/migueltovarb/ISWElectiva110202-17/issues/36) | Visualización de Productos del Menú (MESERO)|
+| [H036](https://github.com/migueltovarb/ISWElectiva110202-17/issues/37) | Visualización de Promociones (MESERO)|
+
+
 
 
 
