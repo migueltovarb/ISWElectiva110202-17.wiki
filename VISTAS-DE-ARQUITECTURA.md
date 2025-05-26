@@ -16,4 +16,4 @@ Vista de despliegue
 
 Diagrama de Información
 
-![image](https://github.com/user-attachments/assets/33cd6e4b-3483-4e15-8b5c-81ddb87c5c3e)
+![image](https://github.com/user-attachments/assets/862e63dd-8890-49c9-ad3a-d724a885d3ac)
