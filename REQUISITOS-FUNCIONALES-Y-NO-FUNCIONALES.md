@@ -8,7 +8,7 @@
 - El sistema debe permitir que tanto el personal como los clientes inicien y cierren sesión según su tipo de cuenta.
 - El sistema debe permitir la recuperación de contraseña de los clientes mediante correo electrónico.
 
-#### 2. Visualización del menú (cliente, mesero y administrador)
+#### 2. Visualización del menú (cliente, personal)
 
 - El cliente debe poder visualizar el menú completo del restaurante, con nombre, descripción, precio, estado (disponible/no disponible) e imagen de los productos y las promociones visualizando si están activas o no junto a sus productos, el precio de cada uno, el precio total sin el descuento y con su respectivo descuento.
 - Los productos deben poder ser clasificados por categoría (entradas, platos principales, postres, bebidas, etc.).
@@ -27,7 +27,7 @@
 - El cliente debe poder seleccionar un método de pago entre tarjeta, Nequi o efectivo.
 - Al confirmar el pedido, debe mostrarse un resumen final antes de enviarlo al restaurante.
 
-#### 5. Notificaciones (cliente y administrador)
+#### 5. Notificaciones (cliente personal)
 
 - El cliente debe recibir notificaciones sobre:
   - Confirmación del pedido.
@@ -42,9 +42,9 @@
 - El administrador y el mesero debe poder cambiar manualmente el estado del pedido.
 - La lista de pedidos debe actualizarse automáticamente sin recargar la página.
 
-#### 7. Historial de pedidos (cliente)
+#### 7. Historial de pedidos (cliente y personal)
 
-- El cliente debe poder acceder a un historial de pedidos anteriores, incluyendo fecha, productos y estados finales.
+- El cliente y el personal deben poder acceder a un historial de pedidos anteriores, incluyendo fecha, productos y estados finales.
 
 #### 8. Gestión del inventario y disponibilidad
 
@@ -56,7 +56,6 @@
 - El administrador debe poder crear promociones con nombre, descripción, productos incluidos, porcentaje de descuento, estado (activa/inactiva), fechas de inicio y fin.
 - El formulario de creación de promociones debe tener validaciones estrictas: porcentaje entre 1% y 100%, fecha de fin posterior a la de inicio, al menos un producto seleccionado.
 - Las promociones deben poder editarse, activarse, desactivarse y eliminarse desde el panel de administración.
-- Solo las promociones activas deben mostrarse a los meseros.
 - Las promociones visibles para los meseros deben incluir nombre, productos incluidos, descuento y tiempo restante.
 
 #### 10. Panel de administración
