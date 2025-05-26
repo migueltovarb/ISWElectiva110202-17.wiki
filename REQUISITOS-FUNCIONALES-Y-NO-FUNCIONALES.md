@@ -8,9 +8,9 @@
 - El sistema debe permitir que tanto el personal como los clientes inicien y cierren sesión según su tipo de cuenta.
 - El sistema debe permitir la recuperación de contraseña de los clientes mediante correo electrónico.
 
-#### 2. Visualización del menú (cliente y mesero)
+#### 2. Visualización del menú (cliente, mesero y administrador)
 
-- El cliente debe poder visualizar el menú completo del restaurante, con nombre, descripción, precio, estado (disponible/no disponible) e imagen de los productos.
+- El cliente debe poder visualizar el menú completo del restaurante, con nombre, descripción, precio, estado (disponible/no disponible) e imagen de los productos y las promociones visualizando si están activas o no junto a sus productos, el precio de cada uno, el precio total sin el descuento y con su respectivo descuento.
 - Los productos deben poder ser clasificados por categoría (entradas, platos principales, postres, bebidas, etc.).
 - Los meseros deben poder acceder al menú, filtrar productos por categoría, buscar por nombre o descripción.
 - Los meseros con permiso pueden editar la información de productos, incluyendo estado y precio.
