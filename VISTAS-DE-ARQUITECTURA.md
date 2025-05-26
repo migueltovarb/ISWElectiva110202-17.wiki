@@ -12,8 +12,8 @@ Vista de desarrollo
 
 Vista de despliegue 
 
-![image](https://github.com/user-attachments/assets/04738338-ab42-4ace-ad6d-467774dbc906)
+![Imagen de WhatsApp 2025-05-26 a las 15 55 10_a0fc46bf](https://github.com/user-attachments/assets/ccf61699-1c69-4067-b766-2047b2f3b12d)
 
-Diagrama de Información
+Vista de Información
 
 ![image](https://github.com/user-attachments/assets/27e3d9dd-5eb9-42a6-b915-2970d8b30669)
