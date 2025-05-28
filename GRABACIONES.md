@@ -1,6 +1,6 @@
 | Número de Grabación | Link |
 |---------------------|------|
-|**Weeklie 1**          | [Grabación 1](https://campusuccedu.sharepoint.com/:v:/s/ElectivaIgrabaciones/EXy0d4Hs4PBKvexo8M0BvjABvxgV5z1ByMaNcpeIrI_3WQ?e=t3DWFa) |
+|**Weeklie 1**          | [Grabación 1](https://1drv.ms/v/c/a8e04ff7cd777f2e/ES1M8iBUDGpMpdfV1x5mFFUBmDwoPSSqejvrsqKJHLdnwA?e=uusggD) |
 | **Weeklie 2**           | [Grabación 2]() |
 | **Sprint 1**           | [Grabación 3]() |
 | **Weeklie 3**           | [Grabación 1]() |
