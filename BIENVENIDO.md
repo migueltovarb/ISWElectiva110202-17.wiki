@@ -4,4 +4,4 @@ Aquí, en la Wiki puede encontrar todo el contenido solicitado. Tener en cuenta 
 
 Muchas gracias por todo lo enseñado. 
 
--Valery Rosero
+- Valery Rosero
