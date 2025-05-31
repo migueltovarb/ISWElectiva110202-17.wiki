@@ -30,7 +30,7 @@
 | [H026](https://github.com/migueltovarb/ISWElectiva110202-17/issues/26) | Cambio de estado de pedidos |
 | [H027](https://github.com/migueltovarb/ISWElectiva110202-17/issues/27) | Notificación de actualizaciones a clientes |
 | [H028](https://github.com/migueltovarb/ISWElectiva110202-17/issues/28) | Crear promociones |
-| [H029](https://github.com/migueltovarb/ISWElectiva110202-17/issues/29) | Acceso a la gestión de promociones |
+| [H029](https://github.com/migueltovarb/ISWElectiva110202-17/issues/29) | Acceso a la gestión de promociones para Administradores |
 | [H030](https://github.com/migueltovarb/ISWElectiva110202-17/issues/30) | Activación de promociones |
 | [H031](https://github.com/migueltovarb/ISWElectiva110202-17/issues/31) | Modificación de promociones |
 | [H032](https://github.com/migueltovarb/ISWElectiva110202-17/issues/32) | Desactivación de promociones |
